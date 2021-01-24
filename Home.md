@@ -7,8 +7,6 @@ Instructor: Abhishek Jain
 
 Time: 1:30pm-2:45 pm Monday and Wednesday
 
-Location: TBD (online)
-
 * Instructor Office Hours: Tuesdays 9:30-10:30 am (Online)
 * TA Office Hours: Wednesdays 9:30-10:30 am (Online)
 * Grading: Project (45%), Assignments (45%), Participation (10%)
