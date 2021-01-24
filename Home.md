@@ -14,9 +14,9 @@ Time: 1:30pm-2:45 pm Monday and Wednesday
 TA: Pratyush Ranjan Tiwari
 * Email: ptiwari4 at jhu.edu
 
-Discussion Board: [Piazza] (piazza.com/jhu/spring2021/601641441)
+#Discussion Board: [Piazza] (piazza.com/jhu/spring2021/601641441)
 
-Homeworks and project submissions: via Gradescope (Entry Code: BPKGR2)
+#Homeworks and project submissions: via Gradescope (Entry Code: BPKGR2)
 
 All course announcements will be made via Piazza, including class cancellations and assignment date changes. Please post questions and queries on Piazza, and expect a response within 48 hours.
 
