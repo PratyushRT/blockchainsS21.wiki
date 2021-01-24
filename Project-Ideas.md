@@ -1,4 +1,4 @@
-This list is preliminary and will expand over time
+<!---This list is preliminary and will expand over time
 
 * Complete a thorough survey of the state of "Proof of Stake" in Ethereum
 * Examine privacy issues with Bitcoin's Lightning Network
@@ -10,3 +10,4 @@ This list is preliminary and will expand over time
 * De-anonymization techniques for Zcash and Monero. What's the state of the art, what can you learn? How about active attacks?
 * Study techniques for preventing theft at exchanges. What improvements could you propose?
 * Algorithmic stablecoins. How do these work, how vulnerable are they, what could you do to improve them?
+--->
