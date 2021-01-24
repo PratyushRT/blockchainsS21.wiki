@@ -16,6 +16,8 @@ TA: Pratyush Ranjan Tiwari
 
 Discussion Board: [Piazza] (piazza.com/jhu/spring2021/601641441)
 
+Homeworks and project submissions: via Gradescope (Entry Code: BPKGR2)
+
 All course announcements will be made via Piazza, including class cancellations and assignment date changes. Please post questions and queries on Piazza, and expect a response within 48 hours.
 
 ## Texts
