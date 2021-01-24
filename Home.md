@@ -3,15 +3,16 @@
 Overview: This course will cover blockchains and their applications to cryptocurrencies and beyond. Topics include blockchains, Bitcoin and altcoins, smart contracts and recent applications such as decentralized finance. Relevant cryptography background will be covered.
 
 ## Administrative:
-Instructor: Abhishek Jain
+**Instructor:** Abhishek Jain
+* Email: abhishek at cs.jhu.edu
 
-Time: 1:30pm-2:45 pm Monday and Wednesday
+**Time:** 1:30pm-2:45 pm Monday and Wednesday
 
 * Instructor Office Hours: Tuesdays 9:30-10:30 am (Online)
 * TA Office Hours: Wednesdays 9:30-10:30 am (Online)
 * Grading: Project (45%), Assignments (45%), Participation (10%)
 
-TA: Pratyush Ranjan Tiwari
+**TA:** Pratyush Ranjan Tiwari
 * Email: ptiwari4 at jhu.edu
 
 **Discussion Board:** [Piazza] (piazza.com/jhu/spring2021/601641441)
