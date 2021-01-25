@@ -9,7 +9,7 @@ Overview: This course will cover blockchains and their applications to cryptocur
 **Time:** 1:30pm-2:45 pm Monday and Wednesday
 
 * Instructor Office Hours: Tuesdays 9:30-10:30 am (Online)
-* TA Office Hours: Wednesdays 9:30-10:30 am (Online)
+* TA Office Hours: Wednesdays 9:30-10:30 am (Online, same as course zoom link)
 * Grading: Project (45%), Assignments (45%), Participation (10%)
 
 **TA:** Pratyush Ranjan Tiwari
