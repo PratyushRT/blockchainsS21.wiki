@@ -27,6 +27,6 @@ Some portions of the course will use [Bitcoin and Cryptocurrency Technologies](h
 
 ## Course Syllabus and Assignments
 
-* Course [[syllabus|Course-Syllabus-2021]] page (includes reading and assignment due dates)
+* Course [[syllabus|Course-Syllabus]] page (includes reading and assignment due dates)
 * [[Assignments]] (will be updated when assignments are available)
 * A list of [[project ideas]] (will be updated soon)
