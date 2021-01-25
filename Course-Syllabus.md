@@ -6,6 +6,6 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 1/25/2021: Crypto Background 
 * Reading: NBFMG Chapter 1
-* Reading: [Shafi+Mihir's Notes (Chapter 8 and 10)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf}
+* Reading: [Shafi+Mihir's Notes (Chapter 8 and 10)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
 * [Lecture slides]
 
