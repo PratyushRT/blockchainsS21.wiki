@@ -1,4 +1,6 @@
-Dates and topics are subject to change. Reading is assigned on the day specified, and will be discussed in the following class. All assignments are submitted via Gradescope. Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx?folderID=6cfe3062-a2ea-4864-b193-acb9015d70e6).
+Dates and topics are subject to change. Reading is assigned on the day specified, and will be discussed in the following class. All assignments are submitted via Gradescope. 
+
+Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx?folderID=6cfe3062-a2ea-4864-b193-acb9015d70e6).
 
 1/25/2021: Introduction 
 * Reading: NBFMG Chapter 0
