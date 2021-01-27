@@ -11,7 +11,7 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * Reading: [Shafi+Mihir's Notes (Chapter 8 and 10)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
 * [Lecture slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture1.pdf)
 
-1/25/2021: Crypto Background  - II
+2/1/2021: Crypto Background  - II
 * Reading: NBFMG Chapter 1
 * Reading: [Shafi+Mihir's Notes (Chapter 8 and 10)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
 * [Lecture Slides]
