@@ -14,4 +14,5 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 2/1/2021: Crypto Background  - II
 * Reading: NBFMG Chapter 1
 * Reading: [Shafi+Mihir's Notes (Chapter 8 and 10)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
-* [Lecture Slides]
+* Reading: [Merkle-Damgard Transformation](https://github.com/PratyushRT/blockchainsS21/blob/master/Papers/Merkle-Damgard.pdf)
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture2.pdf)
