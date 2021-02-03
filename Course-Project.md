@@ -11,3 +11,11 @@
 * Study techniques for preventing theft at exchanges. What improvements could you propose?
 * Algorithmic stablecoins. How do these work, how vulnerable are they, what could you do to improve them?
 --->
+
+The project topics list will be updated soon. Following are the tentative project submission milestones:
+
+**Initial project proposal** will be due **Feb 26**. Feedback will be given on the initial proposal by Mar 2, and re-submissions if required would be due by Mar 7.
+
+**Mid-term project** progress **due Apr 2**, feedback by Apr 5.
+
+**Final submission** will be due **May 13.**
