@@ -16,3 +16,7 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * Reading: [Shafi+Mihir's Notes (Chapter 8 and 10)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
 * Reading: [Merkle-Damgard Transformation](https://github.com/PratyushRT/blockchainsS21/blob/master/Papers/Merkle-Damgard.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture2.pdf)
+
+2/1/2021: Towards Consensus & Bitcoin
+* Reading: NBFMG Chapter 2
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture3.pdf)
