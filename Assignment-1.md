@@ -6,7 +6,7 @@ The second portion is a programming assignment, read the instructions closely. E
 
 Everything should be submitted through Gradescope (Note: Written portion and Programming portion need to be submitted separately through Gradescope.)
 
-# Written portion (20 points)
+# Written portion (35 points)
 
 1. Hash functions (5 points)
 
