@@ -27,5 +27,5 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * Reading: [Bitcoin Whitepaper](https://bitcoin.org/bitcoin.pdf)
 * Reading: [Qureshi: Bitcoin P2P Network](https://nakamoto.com/bitcoins-p2p-network/)
 * Reading: [Dwork-Naor: Combating Junk Mail](https://web.cs.dal.ca/~abrodsky/7301/readings/DwNa93.pdf)
-* Reading: [HashCash](http://www.hashcash.org/papers/hashcash.pdf)
+* Reading: [Bitcoin Analysis](https://eprint.iacr.org/2016/454.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture4.pdf)
