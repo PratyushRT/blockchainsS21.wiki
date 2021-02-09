@@ -26,6 +26,6 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 2/8/2021: Proofs of Work & Bitcoin Consensus
 * Reading: [Bitcoin Whitepaper](https://bitcoin.org/bitcoin.pdf)
 * Reading: [Qureshi: Bitcoin P2P Network](https://nakamoto.com/bitcoins-p2p-network/)
-* Reading: [Dwork-Naor: Combating Junk Mail](https://web.cs.dal.ca/~abrodsky/7301/readings/DwNa93.pdf)
 * Reading: [Pass-Seeman-shelat: Bitcoin Analysis](https://eprint.iacr.org/2016/454.pdf)
+* (Optional) Reading: [Dwork-Naor: Combating Junk Mail](https://web.cs.dal.ca/~abrodsky/7301/readings/DwNa93.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture4.pdf)
