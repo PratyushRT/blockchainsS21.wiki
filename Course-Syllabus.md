@@ -23,7 +23,7 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * Reading: [Paxos](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture3.pdf)
 
-2/5/2021: Assignment 1 Released 
+2/6/2021: Assignment 1 Released 
 
 2/8/2021: Proofs of Work & Bitcoin Consensus
 * Reading: [Bitcoin Whitepaper](https://bitcoin.org/bitcoin.pdf)
