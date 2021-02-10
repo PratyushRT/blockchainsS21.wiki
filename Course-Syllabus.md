@@ -31,3 +31,6 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * Reading: [Pass-Seeman-shelat: Bitcoin Analysis](https://eprint.iacr.org/2016/454.pdf)
 * (Optional) Reading: [Dwork-Naor: Combating Junk Mail](https://web.cs.dal.ca/~abrodsky/7301/readings/DwNa93.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture4.pdf)
+
+2/8/2021: Bitcoin Mechanics
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture5.pdf)
