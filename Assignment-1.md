@@ -25,14 +25,14 @@ Given a secure signature scheme and a collision-resistant hash function, explain
 Let h:  = {0, 1}<sup>n+t</sup> → {0, 1}<sup>n</sup>   be a fixed-length compression function. Suppose we forget a few of the important features of the Merkle-Damgård transformation, and construct a hash function H from h as follows:
 * Let x be the input.
 * Split x into pieces *y<sub>0</sub> , x<sub>1</sub> , x<sub>2</sub> , . . . , x<sub>k</sub>* , where *y<sub>0</sub>* is n bits, and each *x<sub>i</sub>* is t bits. The last
-piece xk should be padded with zeroes if necessary.
+piece *x<sub>k</sub>* should be padded with zeroes if necessary.
 * For i = 1 to k, set yi = h(*y<sub>i-1</sub> ||x<sub>i</sub>* ).
 * Output *y<sub>k</sub>* .
 Basically, it is similar to the Merkle-Damgård transformation, except we loose the IV and the
 final padding block.
-*(a) Describe an easy way to find two messages that are broken up into the same number of
+* (a) Describe an easy way to find two messages that are broken up into the same number of
 pieces, which have the same hash value under H.
-*(b) Describe an easy way to find two messages that are broken up into different number of
+* (b) Describe an easy way to find two messages that are broken up into different number of
 pieces, which have the same hash value under H.
 Hint: Pick any string of length n + 2t, then find a shorter string that collides with it.
 Neither of your collisions above should involve finding a collision in h.
