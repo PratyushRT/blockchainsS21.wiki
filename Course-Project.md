@@ -122,6 +122,7 @@ Blogpost: https://alinush.github.io/2020/11/24/Catalano-Fiore-Vector-Commitments
 
 Research Papers: 
 https://eprint.iacr.org/2011/495.pdf
+https://eprint.iacr.org/2018/1188.pdf
 https://eprint.iacr.org/2020/149
 https://eprint.iacr.org/2020/419.pdf 
 
