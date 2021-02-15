@@ -39,5 +39,5 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture5.pdf)
 
 2/8/2021: Bitcoin Mechanics - II
-* Reading: NBFMG Chapter 3
+* Reading: NBFMG Chapter 3,4,5
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture6.pdf)
