@@ -37,3 +37,7 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * Reading: NBFMG Chapter 3
 * (Optional) Reading: [Pass-shelat: Micropayments](https://shelat.ccis.neu.edu/dl/micropay2.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture5.pdf)
+
+2/8/2021: Bitcoin Mechanics - II
+* Reading: NBFMG Chapter 3
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture6.pdf)
