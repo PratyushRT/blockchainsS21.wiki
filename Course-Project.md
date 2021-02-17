@@ -23,9 +23,7 @@ The project topics list will be updated soon. Following are the tentative projec
 For each of the following topics, if the scope is not defined precisely, you should read the papers and systematize the progress in the topic. Any attempts to improve existing work are encouraged and would be greatly valued in general as well as for grading. We are also attaching resources to help you select topics. In general, the blog posts are a nice first introduction and the papers are what you should read and aim to improve upon for the project. The list of papers is not exhaustive by any means, you should look at and search for papers online. Feel free to discuss with us.
 
 * Detailed analysis of shortcomings/vulnerabilities of existing payment channels like Lightning network. Survey of recent proposals that have strong cryptographic guarantees; their potential limitations and new directions. 
-
 Blogpost: https://en.bitcoin.it/wiki/Payment_channels https://academy.binance.com/en/articles/blockchain-scalability-sidechains-and-payment-channels
-
 Research Papers: 
 https://arxiv.org/abs/2002.06564
 https://eprint.iacr.org/2017/820.pdf 
