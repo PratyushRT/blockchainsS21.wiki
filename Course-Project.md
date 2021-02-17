@@ -20,7 +20,7 @@ The project topics list will be updated soon. Following are the tentative projec
 
 **Final submission** will be due **May 13.**
 
-For each of the following topics, if the scope is not defined precisely, you are expected to read the papers and systematize the progress in the topic. Any attempts to improve existing work are encouraged and would be greatly valued in general as well as for grading. We are also attaching resources to help you select topics. In general, the blog posts are a nice first introduction and the papers are what you should read and aim to improve upon for the project. The list of papers is not exhaustive by any means, you should look at and search for papers online. Please discuss with us before diving deeper into papers not listed here.
+For each of the following topics, if the scope is not defined precisely, you should read the papers and systematize the progress in the topic. Any attempts to improve existing work are encouraged and would be greatly valued in general as well as for grading. We are also attaching resources to help you select topics. In general, the blog posts are a nice first introduction and the papers are what you should read and aim to improve upon for the project. The list of papers is not exhaustive by any means, you should look at and search for papers online. Please feel free to discuss with us.
 
 * Detailed analysis of shortcomings/vulnerabilities of existing payment channels like Lightning network. Survey of recent proposals that have strong cryptographic guarantees; their potential limitations and new directions. 
 
