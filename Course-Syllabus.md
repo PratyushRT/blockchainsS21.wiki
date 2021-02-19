@@ -44,4 +44,6 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 
 2/17/2021: Mining and Alternative Puzzles
 * Reading: NBFMG Chapter 5,8
+* Reading: [Selfish-Mining Paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
+* Reading: [ASIC-Boost White Paper](https://arxiv.org/pdf/1604.00575.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture7.pdf)
