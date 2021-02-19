@@ -33,11 +33,15 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * (Optional) Reading: [Dwork-Naor: Combating Junk Mail](https://web.cs.dal.ca/~abrodsky/7301/readings/DwNa93.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture4.pdf)
 
-2/8/2021: Bitcoin Mechanics
+2/10/2021: Bitcoin Mechanics
 * Reading: NBFMG Chapter 3
 * (Optional) Reading: [Pass-shelat: Micropayments](https://shelat.ccis.neu.edu/dl/micropay2.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture5.pdf)
 
-2/8/2021: Bitcoin Mechanics - II
+2/15/2021: Bitcoin Mechanics - II
 * Reading: NBFMG Chapter 3,4,5
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture6.pdf)
+
+2/17/2021: Mining and Alternative Puzzles
+* Reading: NBFMG Chapter 5,8
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture7.pdf)
