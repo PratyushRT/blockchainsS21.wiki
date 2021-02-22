@@ -48,5 +48,7 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * Reading: [ASIC-Boost White Paper](https://arxiv.org/pdf/1604.00575.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture7.pdf)
 
-2/21/2021: Alternative Puzzles (contd.) and Anonymity
-* Reading: NBFMG Chapter 8,6
+2/21/2021: Alternative Puzzles - II
+* Reading: NBFMG Chapter 8
+* Reading: [Cuckoo Cycles](https://eprint.iacr.org/2014/059.pdf)
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture8.pdf)
