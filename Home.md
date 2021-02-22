@@ -12,8 +12,11 @@ Overview: This course will cover blockchains and their applications to cryptocur
 * TA Office Hours: Wednesdays 9:30-10:30 am (Online, same as course zoom link)
 * Grading: Project (45%), Assignments (45%), Participation (10%)
 
-**TA:** Pratyush Ranjan Tiwari
+**Teaching Assistant:** Pratyush Ranjan Tiwari
 * Email: ptiwari4 at jhu.edu
+
+**Course Assistant:** Trenton Wang
+* Email: ywang382 at jhu.edu
 
 **Discussion Board:** [Piazza] (piazza.com/jhu/spring2021/601641441)
 
