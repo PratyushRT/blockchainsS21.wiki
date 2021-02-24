@@ -48,12 +48,12 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * Reading: [ASIC-Boost White Paper](https://arxiv.org/pdf/1604.00575.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture7.pdf)
 
-2/21/2021: Alternative Puzzles - II
+2/22/2021: Alternative Puzzles - II
 * Reading: NBFMG Chapter 8
 * Reading: [Cuckoo Cycles](https://eprint.iacr.org/2014/059.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture8.pdf)
 
-2/21/2021: Anonymity
+2/24/2021: Anonymity
 * Reading: NBFMG Chapter 6
 * Reading: [CoinJoin](https://bitcointalk.org/index.php?topic=279249.0)
 * (Optional) Reading: [Transaction Tracing in Ransomware Payments](https://arxiv.org/pdf/1804.04080.pdf)
