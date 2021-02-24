@@ -52,3 +52,7 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * Reading: NBFMG Chapter 8
 * Reading: [Cuckoo Cycles](https://eprint.iacr.org/2014/059.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture8.pdf)
+
+2/21/2021: Anonymity
+* Reading: NBFMG Chapter 6
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture9.pdf)
