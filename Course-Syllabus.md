@@ -55,4 +55,7 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 
 2/21/2021: Anonymity
 * Reading: NBFMG Chapter 6
+* Reading: [CoinJoin](https://bitcointalk.org/index.php?topic=279249.0)
+* (Optional) Reading: [Transaction Tracing in Ransomware Payments](https://arxiv.org/pdf/1804.04080.pdf)
+* (Optional) Reading: [TumbleBit](https://eprint.iacr.org/2016/575.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture9.pdf)
