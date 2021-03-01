@@ -64,4 +64,4 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * Reading: NBFMG Chapter 6
 * Reading: [RingCT](https://eprint.iacr.org/2015/1098.pdf)
 * Reading: [Mike Rosulek: ZK Proofs for Sudoku](http://web.engr.oregonstate.edu/~rosulekm/pubs/zk-waldo-talk.pdf)
-* [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture9.pdf)
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture10.pdf)
