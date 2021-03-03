@@ -65,3 +65,8 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * Reading: [RingCT](https://eprint.iacr.org/2015/1098.pdf)
 * Reading: [Mike Rosulek: ZK Proofs for Sudoku](http://web.engr.oregonstate.edu/~rosulekm/pubs/zk-waldo-talk.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture10.pdf)
+
+3/3/2021: Anonymity - III
+* Reading: NBFMG Chapter 6
+* Reading: [More on Zero Knowledge](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/)
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture11.pdf)
