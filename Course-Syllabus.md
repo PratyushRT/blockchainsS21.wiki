@@ -70,3 +70,9 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * Reading: NBFMG Chapter 6
 * Reading: [More on Zero Knowledge](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture11.pdf)
+
+3/8/2021: Proof of Stake
+* Reading: [Fast Byzantine Agreement](https://people.csail.mit.edu/silvio/Selected%20Scientific%20Papers/Distributed%20Computation/BYZANTYNE%20AGREEMENT%20MADE%20TRIVIAL.pdf)
+* Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
+* (Optional) Reading: [Ouroboros (first version)](https://eprint.iacr.org/2016/889.pdf)
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture12.pdf)
