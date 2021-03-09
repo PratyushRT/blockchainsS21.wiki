@@ -49,16 +49,16 @@ For the following two questions, Research the attack mentioned in lecture
 and provide a summary of the types of attacks which fall into this category.
 Why does this attack not affect Proof-of-Work systems?
 
-  3.  **Idioms of Use.** Consider the transaction graph in the figure below – rectangles represent transactions, empty circles represent fresh addresses, and filled in circles represent addresses controlled by the named entity (i.e., A stands for Alice, B stands for Bob, and C stands for Carol). An edge labeled “change” means that the end node is the change address for that transaction, as identified by the heuristics discussed in class. Note that not every transaction has an identified change address.
+  3. **Idioms of Use.** Consider the transaction graph in the figure below – rectangles represent transactions, empty circles represent fresh addresses, and filled in circles represent addresses controlled by the named entity (i.e., A stands for Alice, B stands for Bob, and C stands for Carol). An edge labeled “change” means that the end node is the change address for that transaction, as identified by the heuristics discussed in class. Note that not every transaction has an identified change address.
+
+  ![Graph](https://github.com/PratyushRT/blockchainsS21/blob/master/idioms_of_use.png)
 
       a.  Can an observer identify who was paid by Bob in the transaction marked (1)? Explain how or explain why they cannot be identified with 
           certainty.
 
       b.  Can an observer identity who paid Carol? Explain how or explain why she cannot be identified with certainty.
 
-     
-
-  ![Graph](https://github.com/PratyushRT/blockchainsS21/blob/master/idioms_of_use.png)
+       
 
 ## Programming part:
 
