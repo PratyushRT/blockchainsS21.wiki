@@ -7,15 +7,15 @@ The second portion is a programming assignment, read the instructions closely. E
 Everything should be submitted through Gradescope (Note: Written portion and Programming portion need to be submitted separately through Gradescope.)
 
 ## Written:
-1. **Feather Forking.** Feather forking is an adversarial mining strategy where
-a coalition of miners controlling a fraction α of the total mining power attempts to censor
-transactions by announcing: “If we see a block containing a transaction from our blacklist B,
-we will attempt to fork until we are 3 blocks behind the main chain.” This strategy can be
-shown in a probabilistic state machine:
+1.  **Feather Forking.** Feather forking is an adversarial mining strategy where
+    a coalition of miners controlling a fraction α of the total mining power attempts to censor
+    transactions by announcing: “If we see a block containing a transaction from our blacklist B,
+    we will attempt to fork until we are 3 blocks behind the main chain.” This strategy can be
+    shown in a probabilistic state machine:
 
-![Forking](https://github.com/PratyushRT/blockchainsS21/blob/master/feather_forking.png)
+    ![Forking](https://github.com/PratyushRT/blockchainsS21/blob/master/feather_forking.png)
 
-What is the probability that the censorship attack will succeed in terms of α?
+    What is the probability that the censorship attack will succeed in terms of α?
 
 
 2.  **Mix aggregation.** Suppose Bitcoin was changed such that
@@ -49,16 +49,16 @@ For the following two questions, Research the attack mentioned in lecture
 and provide a summary of the types of attacks which fall into this category.
 Why does this attack not affect Proof-of-Work systems?
 
-3. **Idioms of Use.** Consider the transaction graph in the figure below – rectangles represent transactions, empty circles represent fresh addresses, and filled in circles represent addresses controlled by the named entity (i.e., A stands for Alice, B stands for Bob, and C stands for Carol). An edge labeled “change” means that the end node is the change address for that transaction, as identified by the heuristics discussed in class. Note that not every transaction has an identified change address.
+  3.  **Idioms of Use.** Consider the transaction graph in the figure below – rectangles represent transactions, empty circles represent fresh addresses, and filled in circles represent addresses controlled by the named entity (i.e., A stands for Alice, B stands for Bob, and C stands for Carol). An edge labeled “change” means that the end node is the change address for that transaction, as identified by the heuristics discussed in class. Note that not every transaction has an identified change address.
 
-    a.  Can an observer identify who was paid by Bob in the transaction marked (1)? Explain how or explain why they cannot be identified with 
-        certainty.
+      a.  Can an observer identify who was paid by Bob in the transaction marked (1)? Explain how or explain why they cannot be identified with 
+          certainty.
 
-    b.  Can an observer identity who paid Carol? Explain how or explain why she cannot be identified with certainty.
+      b.  Can an observer identity who paid Carol? Explain how or explain why she cannot be identified with certainty.
 
-   
+     
 
-![Graph](https://github.com/PratyushRT/blockchainsS21/blob/master/idioms_of_use.png)
+  ![Graph](https://github.com/PratyushRT/blockchainsS21/blob/master/idioms_of_use.png)
 
 ## Programming part:
 
