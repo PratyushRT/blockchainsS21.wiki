@@ -76,3 +76,6 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
 * (Optional) Reading: [Ouroboros (first version)](https://eprint.iacr.org/2016/889.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture12.pdf)
+
+3/8/2021: Proof of Stake - II
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture13.pdf)
