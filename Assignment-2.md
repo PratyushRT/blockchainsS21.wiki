@@ -45,9 +45,6 @@ Everything should be submitted through Gradescope (Note: Written portion and Pro
     c.  Suppose at a later time it is revealed that Bob controls W. What
         else does this reveal?
 
-For the following two questions, Research the attack mentioned in lecture
-and provide a summary of the types of attacks which fall into this category.
-Why does this attack not affect Proof-of-Work systems?
 
   3. **Idioms of Use.** Consider the transaction graph in the figure below – rectangles represent transactions, empty circles represent fresh addresses, and filled in circles represent addresses controlled by the named entity (i.e., A stands for Alice, B stands for Bob, and C stands for Carol). An edge labeled “change” means that the end node is the change address for that transaction, as identified by the heuristics discussed in class. Note that not every transaction has an identified change address.
 
