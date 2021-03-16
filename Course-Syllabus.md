@@ -77,5 +77,11 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * (Optional) Reading: [Ouroboros (first version)](https://eprint.iacr.org/2016/889.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture12.pdf)
 
-3/8/2021: Proof of Stake - II
+3/10/2021: Proof of Stake - II
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture13.pdf)
+
+3/15/2021: Scaling
+* Reading: [Lightning Network](https://lightning.network/lightning-network-paper.pdf)
+* Reading: [Wormhole Attack](https://par.nsf.gov/servlets/purl/10168773)
+* Reading: [Anonymity and Concurrency](https://arxiv.org/pdf/1911.09148.pdf)
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture14.pdf)
