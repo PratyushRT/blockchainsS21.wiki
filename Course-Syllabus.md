@@ -85,3 +85,7 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * Reading: [Wormhole Attack](https://par.nsf.gov/servlets/purl/10168773)
 * Reading: [Anonymity and Concurrency](https://arxiv.org/pdf/1911.09148.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture14.pdf)
+
+3/17/2021: Scaling - II
+* Reading: [Thunderella](https://eprint.iacr.org/2017/913.pdf)
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture15.pdf)
