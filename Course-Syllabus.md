@@ -6,7 +6,7 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * Reading: NBFMG Chapter 0
 * [Lecture slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture0.pdf)
 
-1/25/2021: Crypto Background 
+1/27/2021: Crypto Background 
 * Reading: NBFMG Chapter 1
 * Reading: [Shafi+Mihir's Notes (Chapter 8 and 10)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
 * [Lecture slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture1.pdf)
@@ -22,8 +22,6 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * Reading: [PSL Impossibility](https://lamport.azurewebsites.net/pubs/reaching.pdf)
 * Reading: [Paxos](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture3.pdf)
-
-2/6/2021: Assignment 1 Released 
 
 2/8/2021: Proofs of Work & Bitcoin Consensus
 * Reading: NBFMG Chapter 2
@@ -90,6 +88,8 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * Reading: [Thunderella](https://eprint.iacr.org/2017/913.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture15.pdf)
 
-3/17/2021: Smart Contracts and Ethereum
+3/22/2021: Spring Break
+
+3/24/2021: Smart Contracts and Ethereum
 * Reading: [Ethereum Yellow Paper](https://ethereum.github.io/yellowpaper/paper.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture16.pdf)
