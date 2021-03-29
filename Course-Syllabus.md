@@ -93,3 +93,9 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 3/24/2021: Smart Contracts and Ethereum
 * Reading: [Ethereum Yellow Paper](https://ethereum.github.io/yellowpaper/paper.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture16.pdf)
+
+3/29/2021: Applications of Blockchains - I
+* Reading: NBFGMG Chapter 9
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture17.pdf)
+
+3/31/2021: No Class
