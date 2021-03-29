@@ -89,3 +89,7 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 3/17/2021: Scaling - II
 * Reading: [Thunderella](https://eprint.iacr.org/2017/913.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture15.pdf)
+
+3/17/2021: Smart Contracts and Ethereum
+* Reading: [Ethereum Yellow Paper](https://ethereum.github.io/yellowpaper/paper.pdf)
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture16.pdf)
