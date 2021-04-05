@@ -49,7 +49,7 @@ Why does this attack not affect Proof-of-Work systems?
 
 
   [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\tau_1<\tau_2<\tau_3
-  [f2]: http://chart.apis.google.com/chart?cht=tx&chl=P_1\xrightarrow[T_1{\hat}T_3]{q,\tau_3}P_3
+  [f2]: http://chart.apis.google.com/chart?cht=tx&chl=P_1\xrightarrow[T_1{hatT_3]{q,\tau_3}P_3
   [f3]: http://chart.apis.google.com/chart?cht=tx&chl=
   [f4]: http://chart.apis.google.com/chart?cht=tx&chl=
   [f5]: http://chart.apis.google.com/chart?cht=tx&chl=
