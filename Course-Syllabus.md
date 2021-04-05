@@ -99,3 +99,8 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture17.pdf)
 
 3/31/2021: No Class
+
+3/29/2021: Applications of Blockchains - II
+* Reading: NBFGMG Chapter 9
+* Reading: [Secure Computation with Penalties](https://eprint.iacr.org/2014/129.pdf)
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture18.pdf)
