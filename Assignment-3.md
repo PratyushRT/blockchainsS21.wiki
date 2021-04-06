@@ -42,14 +42,7 @@ Why does this attack not affect Proof-of-Work systems?
   to design fair secure computation protocols with penalties. We saw that for ![f1] the
   following is a secure fair three-party reconstruction protocol:
 
-    [f2]!
-    [f3]!
-    [f4]!
-    [f5]!
+    [Penalties](https://github.com/PratyushRT/blockchainsS21/blob/master/securePenalties.png)
 
 
   [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\tau_1<\tau_2<\tau_3
-  [f2]: http://chart.apis.google.com/chart?cht=tx&chl=P_1\xrightarrow[T_1{hatT_3]{q,\tau_3}P_3
-  [f3]: http://chart.apis.google.com/chart?cht=tx&chl=
-  [f4]: http://chart.apis.google.com/chart?cht=tx&chl=
-  [f5]: http://chart.apis.google.com/chart?cht=tx&chl=
