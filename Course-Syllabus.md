@@ -100,7 +100,12 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 
 3/31/2021: No Class
 
-3/29/2021: Applications of Blockchains - II
+4/5/2021: Applications of Blockchains - II
 * Reading: NBFGMG Chapter 9
 * Reading: [Secure Computation with Penalties](https://eprint.iacr.org/2014/129.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture18.pdf)
+
+4/7/2021: Applications of Blockchains - III
+* Reading: [One-Time Programs](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/01/2008-One_Time.pdf)
+* Reading: [One-Time Programs from Blockchains](https://eprint.iacr.org/2017/935.pdf)
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture19.pdf)
