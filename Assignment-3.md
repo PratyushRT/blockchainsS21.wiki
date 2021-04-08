@@ -36,7 +36,15 @@ Why does this attack not affect Proof-of-Work systems?
   the Answer to the Ultimate Question of Life, the Universe, and Everything (unfortunately
   it’s not 42), but you don’t want to share it with the rest of the world by posting it onto the
   blockchain. How do you manage to obtain the kyber crystal without revealing the answer to
-  the world?
+  the world? When this magic box was created, the creator put in it the state of the entire blockchain at
+  the time (yes! the bitcoin blockchain existed back then). To prove to the magic box that the
+  answer has been posted to the blockchain: 1) post answer to the blockchain; 2) wait for a
+  single block to be mined after the block containing your answer; 3) input the entire chain into
+  the box. The magic box verifies if the answer is on the blockchain (duh, it’s magic!), if input
+  blockchain has the same prefix as the one it has, and that each block is valid with respect to
+  the chain. Even though the box is magic, it is offline and has no concept of time.
+  Does your strategy change if you now have to prove that there are 6 blocks following the
+  block containing your answer?
 
 5. **Secure Computation with Penalties.** In class we learned how to use Bitcoins
   to design fair secure computation protocols with penalties. We saw that for ![f1] the
