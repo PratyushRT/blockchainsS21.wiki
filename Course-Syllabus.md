@@ -109,3 +109,8 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * Reading: [One-Time Programs](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/01/2008-One_Time.pdf)
 * Reading: [One-Time Programs from Blockchains](https://eprint.iacr.org/2017/935.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture19.pdf)
+
+4/12/2021: Applications of Blockchains - IV & (Distributed) Oracles for Smart Contracts
+* Reading: [Fair MPC](https://eprint.iacr.org/2017/1091.pdf)
+* Reading: [Chainlink WhitePaper](https://link.smartcontract.com/whitepaper)
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture20.pdf)
