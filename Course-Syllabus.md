@@ -113,7 +113,8 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 4/12/2021: Applications of Blockchains - IV & (Distributed) Oracles for Smart Contracts
 * Reading: [Fair MPC](https://eprint.iacr.org/2017/1091.pdf)
 * Reading: [Chainlink WhitePaper](https://link.smartcontract.com/whitepaper)
-* [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture20.pdf)
+* [Lecture Slides-I](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture20.pdf)
+* [Lecture Slides-II](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture20-II.pdf)
 
 4/14/2021: Spring Break
 
