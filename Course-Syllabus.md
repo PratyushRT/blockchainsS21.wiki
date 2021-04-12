@@ -114,3 +114,9 @@ Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.c
 * Reading: [Fair MPC](https://eprint.iacr.org/2017/1091.pdf)
 * Reading: [Chainlink WhitePaper](https://link.smartcontract.com/whitepaper)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture20.pdf)
+
+4/14/2021: Spring Break
+
+4/19/2021: Guest Lecture: Proofs of Space-Time & Chia ([Krzysztof Pietrzak](https://ist.ac.at/en/research/pietrzak-group/))
+* Reading: [Chia](https://www.chiaexplorer.com/)
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture21.pdf)
